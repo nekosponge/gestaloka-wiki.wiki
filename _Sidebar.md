@@ -29,7 +29,7 @@
 - [店に営業時間はない](店に営業時間はない)
 
 **ランキング（公開ページ）**
-- [最強リセマラランキング](https://nekosponge.github.io/gestaloka-wiki/ranking/最強リセマラランキング.html)
+- [最強リセマラランキング](最強リセマラランキング)
 - [最強パワーランキング](https://nekosponge.github.io/gestaloka-wiki/ranking/最強パワーランキング.html)
 - [リセマラランキング参加者一覧](リセマラランキング参加者一覧)
 - [パワーランキング参加者一覧](パワーランキング参加者一覧)
