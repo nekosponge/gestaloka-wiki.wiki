@@ -31,6 +31,8 @@
 **ランキング（公開ページ）**
 - [最強リセマラランキング](https://nekosponge.github.io/gestaloka-wiki/ranking/最強リセマラランキング.html)
 - [最強パワーランキング](https://nekosponge.github.io/gestaloka-wiki/ranking/最強パワーランキング.html)
+- [リセマラランキング参加者一覧](リセマラランキング参加者一覧)
+- [パワーランキング参加者一覧](パワーランキング参加者一覧)
 
 **編集**
 - [編集の手引き](編集の手引き)
