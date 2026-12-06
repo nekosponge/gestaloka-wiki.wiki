@@ -23,7 +23,7 @@
 </details>
 
 <details>
-<summary>技術</summary>
+<summary>技術・豆知識</summary>
 
 - [申請文の書き方](申請文の書き方)
 - [プレイのコツ](プレイのコツ)
