@@ -7,9 +7,9 @@ dataset: gestaloka-adventure-city-map
 worldId: e77030d1-bad3-4657-9f43-3931c3894dea
 generated: "2026-12-16"
 nodeCount: 869
-routesKnownCount: 668
-nameOnlyCount: 37
-edgeCount: 1814
+routesKnownCount: 670
+nameOnlyCount: 36
+edgeCount: 1818
 schema:
   key: node の一意キー。id がある場合は id と同じ。id が無い場合は "name:<名前>"
   id: '"@xxxxxxxx" 形式の短縮ID。null の場所はID未記録で、名前のみ判明している'
@@ -6463,10 +6463,13 @@ source: 現地での routes 確認の蓄積（2026-11-29〜2026-12-16）
  "id": "@a0de894b",
  "name": "香りの小路",
  "area": "未収集",
- "routesKnown": false,
- "links": null,
- "desc": "行き先として名前だけが分かっている場所です。接続はまだ収集できていません。",
- "note": "2026-12-15の収集で routes に現れた場所"
+ "routesKnown": true,
+ "links": [
+  "@def4ddd6",
+  "@d20fb0d2",
+  "@15a3510e"
+ ],
+ "desc": null
 },
 {
  "key": "@a102c997",
@@ -10451,16 +10454,6 @@ source: 現地での routes 確認の蓄積（2026-11-29〜2026-12-16）
  "note": "道の整理の前は四色広場から直接行けた場所。現行の到達経路は未確認で、収集の対象。"
 },
 {
- "key": "name:旧・癒し処 白夜庵",
- "id": null,
- "name": "旧・癒し処 白夜庵",
- "area": "未収集",
- "routesKnown": false,
- "links": null,
- "desc": "行き先として名前だけが分かっている場所です。接続はまだ収集できていません。",
- "note": "道の整理の前は四色広場から直接行けた場所。現行の到達経路は未確認で、収集の対象。"
-},
-{
  "key": "name:旧渡しの沈み蔵・舟入れ",
  "id": null,
  "name": "旧渡しの沈み蔵・舟入れ",
@@ -10527,6 +10520,17 @@ source: 現地での routes 確認の蓄積（2026-11-29〜2026-12-16）
  "routesKnown": false,
  "links": null,
  "desc": "行き先として名前だけが分かっている場所です。接続はまだ収集できていません。"
+},
+{
+ "key": "@15a3510e",
+ "id": "@15a3510e",
+ "name": "癒し処 白夜庵",
+ "area": null,
+ "routesKnown": true,
+ "links": [
+  "@a0de894b"
+ ],
+ "desc": null
 }
 ]
 ```
@@ -11743,6 +11747,9 @@ from_key と to_key のタブ区切り。links と同じ内容を、経路探索
 @a07b3eda	@637ebf38
 @a0ab1d20	@75b5b3fd
 @a0ab1d20	@1a65b220
+@a0de894b	@def4ddd6
+@a0de894b	@d20fb0d2
+@a0de894b	@15a3510e
 @a1085377	@9874124f
 @a1085377	@9cc136a7
 @a1085377	@bdaafda4
@@ -12350,6 +12357,7 @@ name:商店街の花売りの店先	@9729e1eb
 name:商店街の花売りの店先	name:古本・写本の店先
 name:旧渡しの沈み蔵・舟入れ（@294cbe29。「旧渡しの沈み蔵・舟入れへの道」とも）	@0a50a94a
 name:旧渡しの沈み蔵・舟入れ（@294cbe29。「旧渡しの沈み蔵・舟入れへの道」とも）	@b8315aa8
+@15a3510e	@a0de894b
 ```
 
 ## duplicateNames
