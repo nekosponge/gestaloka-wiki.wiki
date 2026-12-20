@@ -1,4 +1,4 @@
-**GESTALOKA攻略wiki**
+**GESTALOKA攻略wiki各種項目**
 
 - [Home](Home)
 
